@@ -1,6 +1,4 @@
-# Allow search engines to crawl the portfolio
 User-agent: *
 Allow: /
 
-# Sitemap
-Sitemap: https://prakashjai.github.io/sitemap.xml
+Sitemap: https://prakashjai1.github.io/sitemap.xml
