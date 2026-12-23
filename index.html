@@ -1,22 +1,112 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jai Prakash Patel – Frontend Developer</title>
-<meta name="description" content="Jai Prakash Patel, Frontend Developer skilled in React, JavaScript, HTML, CSS and Tailwind CSS. Immediate joiner.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@500;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <!-- SEO Title -->
+    <title>Jai Prakash Patel | Frontend Developer</title>
+
+    <!-- SEO Meta Description -->
+    <meta name="description"
+          content="Jai Prakash Patel is a Frontend Developer
+          and MCA graduate skilled in React.js, JavaScript,
+          HTML, CSS and Tailwind CSS. Immediate joiner.">
+
+    <!-- Author -->
+    <meta name="author" content="Jai Prakash Patel">
+
+    <!-- Search Engine Crawling -->
+    <meta name="robots" content="index, follow">
+
+    <!-- Canonical URL -->
+    <link rel="canonical"
+          href="https://prakashjai.github.io/">
+
+    <!-- Open Graph SEO -->
+    <meta property="og:type" content="website">
+
+    <meta property="og:title"
+          content="Jai Prakash Patel | Frontend Developer">
+
+    <meta property="og:description"
+          content="Explore my frontend development portfolio,
+          React.js projects, skills and experience.">
+
+    <meta property="og:url"
+          content="https://prakashjai.github.io/">
+
+    <meta property="og:site_name"
+          content="Jai Prakash Patel Portfolio">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+
+    <meta name="twitter:title"
+          content="Jai Prakash Patel | Frontend Developer">
+
+    <meta name="twitter:description"
+          content="Frontend Developer and MCA graduate
+          skilled in React.js, JavaScript and Tailwind CSS.">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Jai Prakash Patel",
+        "url": "https://prakashjai.github.io/",
+        "jobTitle": "Frontend Developer",
+        "description": "MCA graduate and Frontend Developer",
+        "sameAs": [
+            "https://github.com/prakashjai1",
+            "https://www.linkedin.com/in/jai-prakash-patel-891795221"
+        ],
+        "knowsAbout": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "React.js",
+            "Tailwind CSS",
+            "Responsive Web Design"
+        ]
+    }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Sora:wght@500;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <div class="glow" id="glow" aria-hidden="true"></div>
 
 <header>
-  <nav class="wrap" aria-label="Main">
-    <a href="#home" class="logo"><span class="grad">Jai Prakash</span></a>
-    <button class="menu" id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav class="wrap" aria-label="Main navigation">
+
+    <a href="#home" class="logo" aria-label="Jai Prakash Patel - Home">
+      <span class="grad">Jai Prakash</span>
+    </a>
+
+    <button
+      class="menu"
+      id="menu"
+      type="button"
+      aria-expanded="false"
+      aria-controls="links"
+      aria-label="Toggle navigation menu">
+      Menu
+    </button>
+
     <ul class="links" id="links">
       <li><a href="#home">Home</a></li>
       <li><a href="#about">About</a></li>
@@ -25,19 +115,39 @@
       <li><a href="#certifications">Certifications</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
+
   </nav>
 </header>
 
 <main>
-<section id="home">
-  <div class="wrap hero">
+<section id="home" aria-labelledby="hero-heading">
+ <div class="wrap hero">
+
     <p class="hello">Hi, I'm</p>
-    <h1><span class="grad">Jai Prakash Patel</span></h1>
-    <p class="role">I'm a <b id="typed"></b><span class="caret" aria-hidden="true"></span></p>
-    <p class="lead">I build responsive, modern web applications using React, JavaScript, HTML, CSS and Tailwind CSS.</p>
+
+    <h1 id="hero-heading">
+      <span class="grad">Jai Prakash Patel</span>
+    </h1>
+
+    <p class="role">
+      I'm a <b id="typed"></b>
+      <span class="caret" aria-hidden="true"></span>
+    </p>
+
+    <p class="lead">
+      I'm a Frontend Developer and MCA graduate who builds
+      responsive, modern web applications using React.js,
+      JavaScript, HTML5, CSS3 and Tailwind CSS.
+    </p>
+
     <div class="btns">
       <a class="btn p" href="#contact">Hire me</a>
-      <a class="btn g" href="assets/Jai%20Prakash%20Patel.pdf" download>Download CV</a>
+
+      <a class="btn g"
+         href="assets/Jai%20Prakash%20Patel.pdf"
+         download>
+         Download CV
+      </a>
     </div>
     <div class="social">
       <a href="https://www.linkedin.com/in/jai-prakash-patel-891795221" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 110-4.2 2.1 2.1 0 010 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>
@@ -47,67 +157,147 @@
   </div>
 </section>
 
-<section id="about">
+<section id="about" aria-labelledby="about-heading">
   <div class="wrap about">
-    <div class="photo"><img src="assets/images/Photo.jpeg" alt="Portrait of Jai Prakash Patel" width="300" height="300"></div>
+
+    <div class="photo">
+      <img
+        src="assets/images/Photo.jpeg"
+        alt="Portrait of Jai Prakash Patel, Frontend Developer"
+        width="300"
+        height="300"
+        loading="lazy"
+        decoding="async"
+      >
+    </div>
+
     <div>
-      <h2>About me</h2>
-      <p>I'm a Frontend Developer with expertise in HTML, CSS, JavaScript, React.js, Tailwind CSS and Git. I enjoy building responsive, user-friendly and accessible web applications with clean, maintainable code. As an MCA graduate, I keep learning modern web technologies to create high-quality digital experiences.</p>
+      <h2 id="about-heading">About Me</h2>
+
+      <p>
+        I'm Jai Prakash Patel, a Frontend Developer and MCA graduate
+        with skills in HTML, CSS, JavaScript, React.js, Tailwind CSS
+        and Git. I build responsive, user-friendly and accessible
+        websites using modern frontend development technologies.
+        I enjoy creating web applications with clean, maintainable
+        code and am currently learning the MERN stack.
+      </p>
+
       <ul class="facts">
-        <li>MCA graduate</li><li>Noida, India</li><li>Frontend Developer</li><li>Immediate joiner</li>
+        <li>MCA Graduate</li>
+        <li>Balrampur, Uttar Pradesh, India</li>
+        <li>Frontend Developer</li>
+        <li>Immediate Joiner</li>
       </ul>
+
     </div>
   </div>
 </section>
 
-<section id="skills">
+<section id="skills" aria-labelledby="skills-heading">
   <div class="wrap">
-    <h2>Technical skills</h2>
-    <p class="sub">The tools I use to build and ship interfaces.</p>
+    <h2 id="skills-heading">Technical Skills</h2>
+
+    <p class="sub">
+      My frontend development skills include HTML, CSS,
+      JavaScript, React.js, Tailwind CSS and Git.
+    </p>
+
     <div class="skills" id="skillGrid"></div>
   </div>
 </section>
 
-<section id="projects">
+<section id="projects" aria-labelledby="projects-heading">
   <div class="wrap">
-    <h2>Projects</h2>
-    <p class="sub">Things I've built, from React apps to API-driven pages.</p>
+    <h2 id="projects-heading">Frontend Development Projects</h2>
+
+    <p class="sub">
+      Explore my web development projects built using React.js,
+      JavaScript, Tailwind CSS and REST APIs.
+    </p>
+
     <div class="projects" id="projGrid"></div>
   </div>
 </section>
 
-<section id="certifications">
+<section id="certifications" aria-labelledby="certifications-heading">
   <div class="wrap">
-    <h2>Certifications</h2>
-    <p class="sub">Courses and programs I've completed.</p>
+    <h2 id="certifications-heading">Certifications</h2>
+
+    <p class="sub">
+      Explore my completed courses and certifications
+      in web development and technical skills.
+    </p>
+
     <div class="certs" id="certGrid"></div>
   </div>
 </section>
 
-<section id="contact">
+<section id="contact" aria-labelledby="contact-heading">
   <div class="wrap contact">
+
     <div>
-      <h2>Let's work together</h2>
-      <p class="sub">I'm available for frontend roles and can join immediately. Send a message and I'll reply soon.</p>
+      <h2 id="contact-heading">Let's Work Together</h2>
+
+      <p class="sub">
+        I'm available for Frontend Developer opportunities
+        and can join immediately. Contact me for job
+        opportunities, React.js projects or collaborations.
+      </p>
+
       <ul class="info">
-        <li><b>Email</b><a href="mailto:prakashjaipatel1@gmail.com">prakashjaipatel1@gmail.com</a></li>
-        <li><b>Phone</b><a href="tel:+916307594735">+91 6307594735</a></li>
-        <li><b>Location</b>Noida, Uttar Pradesh</li>
+        <li>
+          <b>Email</b>
+          <a href="mailto:prakashjaipatel1@gmail.com">
+            prakashjaipatel1@gmail.com
+          </a>
+        </li>
+
+        <li>
+          <b>Phone</b>
+          <a href="tel:+916307594735">
+            +91 6307594735
+          </a>
+        </li>
+
+        <li>
+          <b>Location</b>
+          Balrampur, Uttar Pradesh, India
+        </li>
       </ul>
     </div>
-    <form id="form">
-      <label>Your name<input name="name" required autocomplete="name"></label>
-      <label>Your email<input name="email" type="email" required autocomplete="email"></label>
-      <label>Message<textarea name="msg" required></textarea></label>
-      <button class="btn p" type="submit">Send message</button>
+
+    <form id="form" aria-label="Contact form">
+
+      <label>
+        Your name
+        <input name="name" required autocomplete="name">
+      </label>
+
+      <label>
+        Your email
+        <input name="email" type="email"
+               required autocomplete="email">
+      </label>
+
+      <label>
+        Message
+        <textarea name="msg" required></textarea>
+      </label>
+
+      <button class="btn p" type="submit">
+        Send message
+      </button>
+
     </form>
+
   </div>
 </section>
 </main>
 
-<footer>
+<footer aria-label="Portfolio footer">
   <div class="wrap">
-    <span>© 2026 Jai Prakash Patel. All rights reserved.</span>
+    <span>© <span id="year"></span> Jai Prakash Patel. All rights reserved.</span>
     <span class="avail">Available for work</span>
   </div>
 </footer>
