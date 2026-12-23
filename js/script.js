@@ -199,3 +199,5 @@ document.getElementById("form").addEventListener("submit", (e) => {
   const body = `${f.get("msg")}\n\nFrom: ${f.get("name")} (${f.get("email")})`;
   location.href = `mailto:prakashjaipatel1@gmail.com?subject=${encodeURIComponent("Portfolio message from " + f.get("name"))}&body=${encodeURIComponent(body)}`;
 });
+// Automatically update copyright year
+document.getElementById("year").textContent = new Date().getFullYear();
